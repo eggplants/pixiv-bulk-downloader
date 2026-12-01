@@ -364,7 +364,7 @@ toml = []
 
 [[package]]
 name = "gppt"
-version = "5.1.0"
+version = "5.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "install-playwright" },
@@ -372,9 +372,9 @@ dependencies = [
     { name = "pyotp" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9d/b7/8cf341892aee160cdb732cca4c7aa8959622c933ade27efd57a8c7185522/gppt-5.1.0.tar.gz", hash = "sha256:00ad18f7139d00f260496dc630ce7a7c9bff404eea47d646365ee4f1f2c676e3", size = 19982, upload-time = "2026-08-23T08:45:19.926Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d6/e8/f2e285216154ae860f7fdb45735fea06a4040f92f52083e14405f8031e20/gppt-5.1.1.tar.gz", hash = "sha256:c1b9217f6b5f90e04b5072b9b68549450c139ea4498023ea61fcc2d144be5ee8", size = 20130, upload-time = "2026-11-02T16:46:35.371Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/af/14/7fdcb61e18a5f8c7395b480f78f4f837f109b705dce239c61ae98f5c5fb2/gppt-5.1.0-py3-none-any.whl", hash = "sha256:6eefee83ada3423ef7e53c5ae54501c0eb26a4d1f65b26f6dfff76f250d43194", size = 24329, upload-time = "2026-08-23T08:45:18.957Z" },
+    { url = "https://files.pythonhosted.org/packages/fa/d4/2584ac71661521013b4f4bea53fff34e27cbd87525b0544cbe958b34fdf0/gppt-5.1.1-py3-none-any.whl", hash = "sha256:cbaad491a8512b445403576d4ac5a953645e47694d03fad4a359a587062ecb08", size = 24165, upload-time = "2026-11-02T16:46:34.517Z" },
 ]
 
 [[package]]
