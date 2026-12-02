@@ -5,10 +5,8 @@ updates:
     schedule:
       interval: monthly
     groups:
-      dependencies:
-        dependency-type: production
-      dev-dependencies:
-        dependency-type: development
+      uv:
+        patterns: ["*"]
     cooldown:
       default-days: 7
   - package-ecosystem: github-actions
@@ -17,3 +15,6 @@ updates:
       interval: monthly
     cooldown:
       default-days: 7
+    groups:
+      github-actions:
+        patterns: ["*"]
