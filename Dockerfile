@@ -1,4 +1,4 @@
-FROM python:3.14-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604 AS builder
+FROM python:3.14-slim@sha256:6d1ef73b35eb9aa9e2e268517bc82e2e8ec7a74dbac397b46c70b020331084d0 AS builder
 
 ARG VERSION
 ENV VERSION=${VERSION:-master}
@@ -10,7 +10,7 @@ RUN python -m venv /opt/venv
 RUN /opt/venv/bin/pip install --no-cache-dir \
     "git+https://github.com/eggplants/pixiv-bulk-downloader@${VERSION}"
 
-FROM al3xos/python-distroless:3.14-debian13@sha256:6e4b946fb54414a8f5eda4587f33de341f0d57c72327fccac88ae7234b56790c
+FROM al3xos/python-distroless:3.14-debian13@sha256:32d8e05f2dc213414db01682cbcfe323c7fc921b8ceb4af42bb4fcc008d519c5
 COPY --from=builder /opt/venv /opt/venv
 # Nothing in here launches a venv, so the interpreter is called directly and told
 # where the packages landed.
