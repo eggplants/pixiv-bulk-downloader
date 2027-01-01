@@ -23,7 +23,6 @@ mise run pre-commit                    # ruff + ty + pymarkdown + pyproject-fmt
 mise run ci                            # pre-commit + pytest-cov -- what CI runs
 mise run build                         # build sdist + wheel
 mise run docs                          # pdoc API docs into ./docs
-mise run pinup                         # update the pinned action/image digests
 mise run build-binary                  # PyInstaller standalone binary into ./dist
 ```
 

@@ -4,8 +4,6 @@
 minimum_release_age = "7d"
 
 [tools]
-"aqua:azu/dockerfile-pin" = "1.7.0" # [skip ci]
-pinact = "5.0.2" # [skip ci]
 usage = "7.7.0" # [skip ci]
 python = "3.15.3"
 uv = "0.14.0"
@@ -61,13 +59,6 @@ depends = ["ruff", "ty", "pymarkdown", "pyproject-fmt"]
 [tasks.ci]
 description = "Run CI checks"
 depends = ["pre-commit", "pytest-cov"]
-
-[tasks.pinup]
-description = "Update the pinned action and image digests"
-run = [
-  "pinact run -u --min-age 7",
-  "dockerfile-pin run -u --write --min-age 7",
-]
 
 [tasks.uv-sync]
 description = "Sync UV dependencies"
